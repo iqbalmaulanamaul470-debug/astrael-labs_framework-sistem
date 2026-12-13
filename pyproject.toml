@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astrael-labs-framework-system"
+version = "1.0.0"
+description = "Astrael Labs Framework System: authorized network, web, configuration, integrity, and log-detection assessment"
+requires-python = ">=3.11"
+dependencies = []
+authors = [{ name = "Astrael Labs" }]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+
+[project.scripts]
+astrael = "astrael.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["astrael*"]
