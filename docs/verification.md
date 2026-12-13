@@ -65,6 +65,31 @@ certificate with `openssl`, scans them, audits weak synthetic config/permissions
 tampers with a baselined file, and detects patterns in a synthetic auth/access
 log. The core logic is real; the demo data is synthetic.
 
+## GitHub verification
+
+Repository: https://github.com/iqbalmaulanamaul470-debug/astrael-labs_framework-sistem
+
+Verified from a fresh shallow clone:
+
+```bash
+git clone --depth 1 https://github.com/iqbalmaulanamaul470-debug/astrael-labs_framework-sistem.git
+cd astrael-labs_framework-sistem
+make test
+make demo
+```
+
+Observed:
+
+```text
+Ran 39 tests in ~9s
+OK
+
+Findings: total=51 critical=0 high=12 medium=21 low=10 info=8
+Detection alerts: 6 parsed_events=38
+Integrity summary: checked=1 modified=1 missing=0 added=0
+[demo] PASS: live TCP, HTTP/TLS, config/permission, integrity, and log-detection paths executed.
+```
+
 ## Reproduce
 
 ```bash

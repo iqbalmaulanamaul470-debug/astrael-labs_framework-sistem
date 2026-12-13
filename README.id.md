@@ -8,6 +8,7 @@ JSON/CSV), serta brief red team/blue team dari temuan.
 
 Nama tool: `astrael-labs_framework-sistem`
 Lokasi proyek: `/root/workspace/astrael-labs_framework-sistem`
+Repository: https://github.com/iqbalmaulanamaul470-debug/astrael-labs_framework-sistem
 Package: `astrael`
 Python: 3.11+ (uji di 3.13), tanpa dependensi runtime `pip`.
 

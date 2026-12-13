@@ -5,6 +5,8 @@ assessment framework for authorized network reconnaissance, HTTP/HTTPS/TLS
 checks, SSH configuration and permission audits, file-integrity verification,
 and log-based detection.
 
+Repository: https://github.com/iqbalmaulanamaul470-debug/astrael-labs_framework-sistem
+
 It is a working tool, not a placeholder: the core performs real TCP connects,
 HTTP/TLS handshakes, file hashing, permission checks, and log parsing. The demo
 uses live local servers and synthetic weak configuration/log data.
