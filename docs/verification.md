@@ -81,7 +81,7 @@ make demo
 Observed:
 
 ```text
-Ran 39 tests in ~9s
+Ran 39 tests in ~10-18s
 OK
 
 Findings: total=51 critical=0 high=12 medium=21 low=10 info=8
